@@ -1,0 +1,631 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "CampoDuo ChatGPT low-poly prototype"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "survivor_female",
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "children": [
+        1
+      ]
+    },
+    {
+      "name": "joint_pelvis",
+      "translation": [
+        0,
+        0.92,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "children": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        12,
+        17,
+        22
+      ]
+    },
+    {
+      "name": "torso",
+      "translation": [
+        0,
+        0.27,
+        0
+      ],
+      "scale": [
+        0.42,
+        0.55,
+        0.23
+      ],
+      "children": [],
+      "mesh": 0
+    },
+    {
+      "name": "backpack",
+      "translation": [
+        0,
+        0.3,
+        -0.19
+      ],
+      "scale": [
+        0.3,
+        0.4,
+        0.16
+      ],
+      "children": [],
+      "mesh": 3
+    },
+    {
+      "name": "neck",
+      "translation": [
+        0,
+        0.58,
+        0
+      ],
+      "scale": [
+        0.12,
+        0.12,
+        0.12
+      ],
+      "children": [],
+      "mesh": 2
+    },
+    {
+      "name": "head",
+      "translation": [
+        0,
+        0.78,
+        0
+      ],
+      "scale": [
+        0.22,
+        0.25,
+        0.22
+      ],
+      "children": [],
+      "mesh": 2
+    },
+    {
+      "name": "chest_gear",
+      "translation": [
+        0,
+        0.32,
+        0.12
+      ],
+      "scale": [
+        0.34,
+        0.1,
+        0.035
+      ],
+      "children": [],
+      "mesh": 3
+    },
+    {
+      "name": "joint_shoulder_L",
+      "translation": [
+        -0.25,
+        0.48,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "children": [
+        8,
+        9
+      ]
+    },
+    {
+      "name": "upper_arm_L",
+      "translation": [
+        0,
+        -0.18,
+        0
+      ],
+      "scale": [
+        0.15,
+        0.38,
+        0.15
+      ],
+      "children": [],
+      "mesh": 0
+    },
+    {
+      "name": "joint_elbow_L",
+      "translation": [
+        0,
+        -0.38,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "children": [
+        10,
+        11
+      ]
+    },
+    {
+      "name": "forearm_L",
+      "translation": [
+        0,
+        -0.17,
+        0
+      ],
+      "scale": [
+        0.13,
+        0.34,
+        0.13
+      ],
+      "children": [],
+      "mesh": 0
+    },
+    {
+      "name": "hand_L",
+      "translation": [
+        0,
+        -0.37,
+        0
+      ],
+      "scale": [
+        0.12,
+        0.13,
+        0.12
+      ],
+      "children": [],
+      "mesh": 2
+    },
+    {
+      "name": "joint_hip_L",
+      "translation": [
+        -0.12,
+        -0.2,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "children": [
+        13,
+        14
+      ]
+    },
+    {
+      "name": "thigh_L",
+      "translation": [
+        0,
+        -0.23,
+        0
+      ],
+      "scale": [
+        0.18,
+        0.48,
+        0.19
+      ],
+      "children": [],
+      "mesh": 1
+    },
+    {
+      "name": "joint_knee_L",
+      "translation": [
+        0,
+        -0.47,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "children": [
+        15,
+        16
+      ]
+    },
+    {
+      "name": "shin_L",
+      "translation": [
+        0,
+        -0.21,
+        0
+      ],
+      "scale": [
+        0.15,
+        0.43,
+        0.16
+      ],
+      "children": [],
+      "mesh": 1
+    },
+    {
+      "name": "boot_L",
+      "translation": [
+        0,
+        -0.45,
+        0.05
+      ],
+      "scale": [
+        0.19,
+        0.12,
+        0.28
+      ],
+      "children": [],
+      "mesh": 4
+    },
+    {
+      "name": "joint_shoulder_R",
+      "translation": [
+        0.25,
+        0.48,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "children": [
+        18,
+        19
+      ]
+    },
+    {
+      "name": "upper_arm_R",
+      "translation": [
+        0,
+        -0.18,
+        0
+      ],
+      "scale": [
+        0.15,
+        0.38,
+        0.15
+      ],
+      "children": [],
+      "mesh": 0
+    },
+    {
+      "name": "joint_elbow_R",
+      "translation": [
+        0,
+        -0.38,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "children": [
+        20,
+        21
+      ]
+    },
+    {
+      "name": "forearm_R",
+      "translation": [
+        0,
+        -0.17,
+        0
+      ],
+      "scale": [
+        0.13,
+        0.34,
+        0.13
+      ],
+      "children": [],
+      "mesh": 0
+    },
+    {
+      "name": "hand_R",
+      "translation": [
+        0,
+        -0.37,
+        0
+      ],
+      "scale": [
+        0.12,
+        0.13,
+        0.12
+      ],
+      "children": [],
+      "mesh": 2
+    },
+    {
+      "name": "joint_hip_R",
+      "translation": [
+        0.12,
+        -0.2,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "children": [
+        23,
+        24
+      ]
+    },
+    {
+      "name": "thigh_R",
+      "translation": [
+        0,
+        -0.23,
+        0
+      ],
+      "scale": [
+        0.18,
+        0.48,
+        0.19
+      ],
+      "children": [],
+      "mesh": 1
+    },
+    {
+      "name": "joint_knee_R",
+      "translation": [
+        0,
+        -0.47,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "children": [
+        25,
+        26
+      ]
+    },
+    {
+      "name": "shin_R",
+      "translation": [
+        0,
+        -0.21,
+        0
+      ],
+      "scale": [
+        0.15,
+        0.43,
+        0.16
+      ],
+      "children": [],
+      "mesh": 1
+    },
+    {
+      "name": "boot_R",
+      "translation": [
+        0,
+        -0.45,
+        0.05
+      ],
+      "scale": [
+        0.19,
+        0.12,
+        0.28
+      ],
+      "children": [],
+      "mesh": 4
+    }
+  ],
+  "meshes": [
+    {
+      "name": "mesh_jacket",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0
+          },
+          "indices": 1,
+          "material": 0
+        }
+      ]
+    },
+    {
+      "name": "mesh_pants",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0
+          },
+          "indices": 1,
+          "material": 1
+        }
+      ]
+    },
+    {
+      "name": "mesh_skin",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0
+          },
+          "indices": 1,
+          "material": 2
+        }
+      ]
+    },
+    {
+      "name": "mesh_gear",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0
+          },
+          "indices": 1,
+          "material": 3
+        }
+      ]
+    },
+    {
+      "name": "mesh_accent",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0
+          },
+          "indices": 1,
+          "material": 4
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "jacket",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.34,
+          0.29,
+          0.23,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.92
+      }
+    },
+    {
+      "name": "pants",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.22,
+          0.25,
+          0.23,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.92
+      }
+    },
+    {
+      "name": "skin",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.72,
+          0.52,
+          0.39,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.92
+      }
+    },
+    {
+      "name": "gear",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.27,
+          0.3,
+          0.25,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.92
+      }
+    },
+    {
+      "name": "accent",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.48,
+          0.34,
+          0.23,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.92
+      }
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "data:application/octet-stream;base64,AAAAvwAAAL8AAAC/AAAAPwAAAL8AAAC/AAAAPwAAAD8AAAC/AAAAvwAAAD8AAAC/AAAAvwAAAL8AAAA/AAAAPwAAAL8AAAA/AAAAPwAAAD8AAAA/AAAAvwAAAD8AAAA/AAACAAEAAAADAAIABAAFAAYABAAGAAcAAAABAAUAAAAFAAQAAgADAAcAAgAHAAYAAAAEAAcAAAAHAAMAAQACAAYAAQAGAAUA",
+      "byteLength": 168
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 96,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 96,
+      "byteLength": 72,
+      "target": 34963
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 8,
+      "type": "VEC3",
+      "min": [
+        -0.5,
+        -0.5,
+        -0.5
+      ],
+      "max": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5123,
+      "count": 36,
+      "type": "SCALAR",
+      "min": [
+        0
+      ],
+      "max": [
+        7
+      ]
+    }
+  ],
+  "extras": {
+    "description": "Modular low-poly humanoid. Body parts are separate nodes under named joint pivots; rotate pivots for simple blockout animation. No skinning or textures.",
+    "units": "meters",
+    "heightApprox": 1.8
+  }
+}
